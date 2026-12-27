@@ -4,6 +4,38 @@ import Layout from "@/layouts/Layout.astro";
 
 const projects = [
   {
+    title: "QCLaundry — Commercial Laundry OS",
+    description: "A commercial laundry operations platform that moves linen through six phases — Facility, Collection, Laundry, QC, Packing, and Delivery — where every stock change is backed by a document instead of a printed sticker. Two counting modes share one flow: BULK counts per linen type, RFID scans one tag per piece. Ships with role-based permissions, loss/rewash handling, printable delivery orders, and a companion Android app for handheld scanning.",
+    technologies: ["TanStack Start", "TypeScript", "PostgreSQL", "Drizzle ORM", "Tailwind CSS", "Docker"],
+    liveUrl: "https://qclaundry.app",
+    status: "Live",
+    featured: true,
+    image: "/projects/qclaundry-preview.png",
+    highlights: [
+      "Six-phase linen lifecycle driven strictly by documents (Serah Terima, Penerimaan, QC, Delivery Order)",
+      "BULK counting per linen type and RFID tag-per-piece scanning share the same flow and permissions",
+      "HP + SLED handheld workflow for Facility, Collection, Penerimaan, Opname, and Serah Terima Linen Bersih",
+      "Loss, Retur, Rewash, and Rusak pathways with a full audit trail — nothing is ever deleted",
+      "Role-based access control, per-tag condition history, and printable delivery notes"
+    ]
+  },
+  {
+    title: "LAZIS Baitul Karim",
+    description: "Official website for LAZIS Baitul Karim, an Islamic charity foundation (zakat, infaq, and shodaqoh) based in Tanah Abang, Jakarta. Rebuilt as a static-first Astro site: a 3D hero renders as a single React island while every other route ships without framework JavaScript, with structured content collections for programs and activity galleries, donation account/QRIS info, and social share cards.",
+    technologies: ["Astro", "React", "Three.js", "TypeScript", "Vercel"],
+    liveUrl: "https://lazisbaitulkarim.org",
+    status: "Live",
+    featured: true,
+    image: "/projects/lazis-baitul-karim-preview.png",
+    highlights: [
+      "Static-first Astro build: 8 routes, no framework JS outside the 3D hero island",
+      "React Three Fiber hero scene animated with motion, honoring prefers-reduced-motion",
+      "Astro Content Collections with Zod schemas for programs, activity galleries, and donation info",
+      "Lightbox galleries, dark/light theme, WhatsApp contact, and 1200x630 OG share cards",
+      "Lighthouse 100 on desktop and 97-100 on mobile across all routes"
+    ]
+  },
+  {
     title: "Catetin Tracker",
     description: "A fast and seamless financial tracking assistant designed for individuals and MSMEs. It bridges the convenience of a Telegram Bot for instant daily logging with a robust Web Dashboard for comprehensive data visualization, analytics, and accounting.",
     technologies: ["Tanstack Start", "TypeScript", "Tailwind CSS", "Telegram Bot API", "Netlify"],
